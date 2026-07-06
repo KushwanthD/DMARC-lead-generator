@@ -1,0 +1,13 @@
+# Excel reports containing output data
+*_Results.xlsx
+Company_Results.xlsx
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db
